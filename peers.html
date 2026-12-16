@@ -51,20 +51,20 @@ a{color:#60a5fa}
 <h2>Peer Stats</h2>
 <div class="row"><span class="label">Network</span><span class="value">Celestia Mainnet</span></div>
 <div class="row"><span class="label">Chain ID</span><span class="value">celestia</span></div>
-<div class="row"><span class="label">Height</span><span class="value">16,843,137</span></div>
-<div class="row"><span class="label">Verified Peers</span><span class="value">9/16</span></div>
-<div class="row"><span class="label">Last Updated</span><span class="value">2026-12-16 00:04 UTC</span></div>
+<div class="row"><span class="label">Height</span><span class="value">16,850,770</span></div>
+<div class="row"><span class="label">Verified Peers</span><span class="value">8/18</span></div>
+<div class="row"><span class="label">Last Updated</span><span class="value">2026-12-16 06:04 UTC</span></div>
 </div>
 
 <div class="card">
 <h2>Quick Setup</h2>
 <div class="step"><span class="step-num">1</span><span class="step-title">Copy persistent_peers</span>
 <p>Click the button to copy the verified peers string to your clipboard.</p>
-<pre id="peers-str">0a57fb22761d9b130a692e184bea67b0f091531b@193.34.213.190:17007,3f554fdb0b54edf388437ec11921db43f86b57e7@5.199.165.16:40656,fc25a389790d9f1e8dc39496313e1e0fe2b138f7@135.181.138.95:2890,7f067f54987cccfe489fbe302ff1bf6c56aaf02f@79.127.178.236:23656,c11d266d45279fae912d7b6ac6ff011306e2cc12@31.7.196.106:26656,ab82169cc06182d4272f7c738f4040a04274aaea@3.221.124.218:26656,625c10902b0f7e88523bf1ec5bd66ade7a6d59c3@154.51.166.77:26656,d8208e316ea187272488badb2a70f0a1f169fc6e@5.83.152.172:26656,ca92abdc4599dd91dd63e689c64c468df5425f2c@95.216.100.99:12056</pre>
+<pre id="peers-str">0a57fb22761d9b130a692e184bea67b0f091531b@193.34.213.190:17007,3f554fdb0b54edf388437ec11921db43f86b57e7@5.199.165.16:40656,fc25a389790d9f1e8dc39496313e1e0fe2b138f7@135.181.138.95:2890,ab82169cc06182d4272f7c738f4040a04274aaea@3.221.124.218:26656,d9bfa29e0cf9c4ce0cc9c26d98e5d97228f93b0b@65.109.88.38:12056,c11d266d45279fae912d7b6ac6ff011306e2cc12@31.7.196.106:26656,625c10902b0f7e88523bf1ec5bd66ade7a6d59c3@154.51.166.77:26656,c090f69f6c2ad38af9985fe935f15589f4185a57@188.245.224.42:26656</pre>
 <button class="btn" onclick="copyPeers()">Copy PEERS</button>
 </div>
 <div class="step"><span class="step-num">2</span><span class="step-title">Apply to config.toml</span>
-<pre>sed -i 's/^persistent_peers = .*/persistent_peers = "0a57fb22761d9b130a692e184bea67b0f091531b@193.34.213.190:17007,3f554fdb0b54edf388437ec11921db43f86b57e7@5.199.165.16:40656,fc25a389790d9f1e8dc39496313e1e0fe2b138f7@135.181.138.95:2890,7f067f54987cccfe489fbe302ff1bf6c56aaf02f@79.127.178.236:23656,c11d266d45279fae912d7b6ac6ff011306e2cc12@31.7.196.106:26656,ab82169cc06182d4272f7c738f4040a04274aaea@3.221.124.218:26656,625c10902b0f7e88523bf1ec5bd66ade7a6d59c3@154.51.166.77:26656,d8208e316ea187272488badb2a70f0a1f169fc6e@5.83.152.172:26656,ca92abdc4599dd91dd63e689c64c468df5425f2c@95.216.100.99:12056"/' ~/.celestia-app/config/config.toml</pre>
+<pre>sed -i 's/^persistent_peers = .*/persistent_peers = "0a57fb22761d9b130a692e184bea67b0f091531b@193.34.213.190:17007,3f554fdb0b54edf388437ec11921db43f86b57e7@5.199.165.16:40656,fc25a389790d9f1e8dc39496313e1e0fe2b138f7@135.181.138.95:2890,ab82169cc06182d4272f7c738f4040a04274aaea@3.221.124.218:26656,d9bfa29e0cf9c4ce0cc9c26d98e5d97228f93b0b@65.109.88.38:12056,c11d266d45279fae912d7b6ac6ff011306e2cc12@31.7.196.106:26656,625c10902b0f7e88523bf1ec5bd66ade7a6d59c3@154.51.166.77:26656,c090f69f6c2ad38af9985fe935f15589f4185a57@188.245.224.42:26656"/' ~/.celestia-app/config/config.toml</pre>
 </div>
 <div class="step"><span class="step-num">3</span><span class="step-title">Restart node</span>
 <pre>sudo systemctl restart celestia-appd</pre>
