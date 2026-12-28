@@ -1,9 +1,9 @@
 # Celestia Peers
 
-**Height:** 17224697
+**Height:** 17232322
 **Peers:** 15
 
-Last updated: 2026-12-28 12:04 UTC | Verified: 15/26
+Last updated: 2026-12-28 18:04 UTC | Verified: 15/24
 
 ## How we collect peers
 
